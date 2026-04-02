@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "CSV Bottom Panel",
+  "version": "1.0.0",
+  "description": "Searchable bottom-right panel from CSV file",
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["data/notes.csv"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
